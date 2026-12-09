@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Rays Kitchen</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Order Online</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <p>If you have any questions, comments, or feedback, we would love to hear from you! Please use the contact form below or reach out to us through the provided contact information.</p>
+            <form action="submit_contact.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+                <input type="submit" value="Submit">
+            </form>
+            <h3>Contact Information</h3>
+            <p>Address: 123 Main Street, Anytown, USA</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Email: <a href="mailto:info@rayskitchen.com">info@rayskitchen.com</a></p>
+        </section>
+    </main>
+</body>
+</html>
