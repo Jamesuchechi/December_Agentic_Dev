@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+    background: darkblue;
+}
+
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    margin-top: 50px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+    padding: 50px;
+    border: 10px solid black;
+}
+
+.box2 {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    margin-top: 50px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+    padding: 50px;
+    border: 10px solid black;
+}
+
+.box3 {
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+    margin-top: 50px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+    padding: 50px;
+    border: 10px solid black;
+}
